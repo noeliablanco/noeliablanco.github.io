@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Noelia Blanco Rodríguez | Física, análisis de datos y control de calidad</title>
+<meta name="claude:search" content="Web personal de Noelia Blanco Rodríguez, graduada en Física por la USC, con perfil de análisis de datos, control de calidad y optimización de procesos. Presenta su experiencia en laboratorio, su TFG de caracterización de materiales, sus certificaciones y sus datos de contacto. Funciona como un currículum web o portfolio profesional.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --paper:#eef2f0; --panel:#f8faf9; --ink:#14232b; --muted:#53636b; --line:#c9d4d0;
+  --accent:#0f6e7a; --signal:#b8740f; --grid:rgba(15,110,122,.08);
+  --serif:"Spectral",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0f1a1f; --panel:#15242b; --ink:#e6eeeb; --muted:#9bb0b6; --line:#2a3d45;
+    --accent:#5cc4d1; --signal:#e8a63c; --grid:rgba(92,196,209,.07); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0f1a1f; --panel:#15242b; --ink:#e6eeeb; --muted:#9bb0b6; --line:#2a3d45;
+  --accent:#5cc4d1; --signal:#e8a63c; --grid:rgba(92,196,209,.07); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{
+  margin:0;background-color:var(--paper);color:var(--ink);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px;
+  font:400 1.0625rem/1.65 var(--sans);
+}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+header.top strong{font-family:var(--serif);font-size:1.15rem}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-size:.95rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:3.5rem 0 4rem;display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.6rem,6.5vw,4.6rem);line-height:1;margin:0 0 1.25rem;letter-spacing:-.02em}
+.hero .role{font-family:var(--serif);font-style:italic;font-size:1.35rem;color:var(--accent);margin:0 0 1.25rem}
+.hero p.lead{max-width:34rem;color:var(--muted);margin:0 0 1.75rem}
+.cta{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:1.5px solid var(--ink);border-radius:3px;text-decoration:none;color:var(--ink);font-weight:500}
+.btn.primary{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--accent)}
+figure.plot{margin:0;background:var(--panel);border:1px solid var(--line);padding:1.25rem 1.25rem 1rem}
+figure.plot svg{width:100%;height:auto;display:block}
+figure.plot figcaption{font-size:.85rem;color:var(--muted);margin-top:.75rem}
+.plot text{fill:var(--muted);font:12px var(--sans)}
+.plot .lab{fill:var(--ink);font-weight:600}
+section{padding:3.5rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:600;font-size:2rem;margin:0 0 1.75rem;letter-spacing:-.01em}
+.perfil p{max-width:44rem;font-family:var(--serif);font-size:1.2rem;line-height:1.7;margin:0 0 1rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5rem,1fr));border:1px solid var(--line);background:var(--panel)}
+.stats div{padding:1.25rem 1rem;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:var(--serif);font-size:2.2rem;line-height:1.1;color:var(--accent)}
+.stats span{font-size:.88rem;color:var(--muted)}
+.job{display:grid;grid-template-columns:11rem 1fr;gap:1.5rem;padding:1.75rem 0;border-bottom:1px solid var(--line)}
+.job:last-child{border-bottom:0}
+.job time{color:var(--muted);font-size:.92rem}
+.job h3{font-family:var(--serif);font-size:1.35rem;margin:0 0 .25rem}
+.job .where{color:var(--accent);margin:0 0 .75rem;font-weight:500}
+.job ul{margin:0;padding-left:1.15rem}
+.job li{margin-bottom:.5rem;max-width:44rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.cols h3{font-family:var(--serif);font-size:1.2rem;margin:0 0 .75rem;padding-bottom:.5rem;border-bottom:2px solid var(--signal)}
+.cols ul{list-style:none;padding:0;margin:0}
+.cols li{padding:.3rem 0}
+.cols p{margin:0;color:var(--muted)}
+.certs{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.certs li{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:.9rem 1.1rem;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent)}
+.certs em{font-style:normal;color:var(--muted);font-size:.92rem}
+.contact p{max-width:40rem;font-family:var(--serif);font-size:1.2rem}
+.contact ul{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;gap:.5rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;gap:2rem;padding-top:2rem}
+  .job{grid-template-columns:1fr;gap:.5rem}
+  nav a{margin:0 1rem 0 0}
+  .stats div{border-right:0;border-bottom:1px solid var(--line)}
+}
+.tfg-lead{max-width:44rem;font-family:var(--serif);font-size:1.2rem;line-height:1.7;margin:0 0 .5rem}.tfg-meta{color:var(--muted);font-size:.92rem;margin:0 0 2rem}.chartbox{margin:0 0 2.5rem}.chartbox svg{width:100%;max-width:40rem;height:auto;display:block}.chartbox text{fill:var(--muted);font:12px var(--sans)}.chartbox .lab{fill:var(--ink)}.chartbox figcaption{font-size:.88rem;color:var(--muted);max-width:40rem;margin-top:.5rem}.k1{color:var(--accent);font-weight:600}.k2{color:var(--signal);font-weight:600}.tscroll{overflow-x:auto;margin:0 0 1rem}.tscroll table{border-collapse:collapse;min-width:34rem;width:100%;background:var(--panel);font-size:.92rem}.tscroll th,.tscroll td{border:1px solid var(--line);padding:.55rem .7rem;text-align:left}.tscroll th{font-weight:600}.tfg-note{margin:2rem 0 0;padding:1rem 1.2rem;border-left:4px solid var(--signal);background:var(--panel);max-width:44rem}.tfg-note h3{font-family:var(--serif);margin:0 0 .4rem;font-size:1.15rem}.tfg-note p{margin:0}.sub{font-size:.75em;vertical-align:sub;line-height:0}
+@media print{
+  body{background:#fff;color:#000}
+  nav,.cta{display:none}
+  section{padding:1.25rem 0;break-inside:avoid}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Noelia Blanco Rodríguez</strong>
+    <nav aria-label="Secciones">
+      <a href="#perfil">Perfil</a><a href="#experiencia">Experiencia</a><a href="#tfg">TFG</a><a href="#habilidades">Habilidades</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Noelia Blanco Rodríguez</h1>
+        <p class="role">Física. Análisis de datos, control de calidad y optimización de procesos.</p>
+        <p class="lead">Entiendo por qué algo funciona, lo optimizo y, si falla, busco la causa. Para mí, un resultado vale lo que vale su medición: rigurosa, comprobada y documentada.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:noblaro24@gmail.com">Escríbeme</a>
+          <a class="btn" href="https://www.linkedin.com/in/noeliablancorodriguez">LinkedIn</a>
+          <a class="btn" href="https://github.com/noeliablanco">GitHub</a>
+        </div>
+      </div>
+
+      <figure class="plot">
+        <svg viewBox="0 0 360 210" role="img" aria-label="Esquema: las medidas de TEM y de DLS dan tamaños de micela entre 10 y 16 nanómetros, dentro del mismo rango">
+          <line x1="40" y1="170" x2="340" y2="170" stroke="currentColor" stroke-opacity=".5"/>
+          <g stroke="currentColor" stroke-opacity=".5">
+            <line x1="40" y1="170" x2="40" y2="175"/><line x1="100" y1="170" x2="100" y2="175"/>
+            <line x1="160" y1="170" x2="160" y2="175"/><line x1="220" y1="170" x2="220" y2="175"/>
+            <line x1="280" y1="170" x2="280" y2="175"/><line x1="340" y1="170" x2="340" y2="175"/>
+          </g>
+          <text x="40" y="191" text-anchor="middle">0</text><text x="100" y="191" text-anchor="middle">5</text>
+          <text x="160" y="191" text-anchor="middle">10</text><text x="220" y="191" text-anchor="middle">15</text>
+          <text x="280" y="191" text-anchor="middle">20</text><text x="340" y="191" text-anchor="middle">25</text>
+          <text x="340" y="205" text-anchor="end">tamaño de micela (nm)</text>
+          <rect x="160" y="22" width="72" height="136" fill="var(--accent)" opacity=".1"/>
+          <text class="lab" x="30" y="62" text-anchor="end">TEM</text>
+          <line x1="160" y1="58" x2="232" y2="58" stroke="var(--accent)" stroke-width="3"/>
+          <line x1="160" y1="50" x2="160" y2="66" stroke="var(--accent)" stroke-width="3"/>
+          <line x1="232" y1="50" x2="232" y2="66" stroke="var(--accent)" stroke-width="3"/>
+          <circle cx="196" cy="58" r="6" fill="var(--accent)"/>
+          <text class="lab" x="30" y="122" text-anchor="end">DLS</text>
+          <line x1="160" y1="118" x2="232" y2="118" stroke="var(--signal)" stroke-width="3"/>
+          <line x1="160" y1="110" x2="160" y2="126" stroke="var(--signal)" stroke-width="3"/>
+          <line x1="232" y1="110" x2="232" y2="126" stroke="var(--signal)" stroke-width="3"/>
+          <circle cx="196" cy="118" r="6" fill="var(--signal)"/>
+          <text x="196" y="150" text-anchor="middle" class="lab">10 a 16 nm</text>
+        </svg>
+        <figcaption>Dos técnicas independientes, microscopía electrónica y dispersión de luz, coinciden en el tamaño de micela. Esquema ilustrativo; los datos reales están en la sección de mi TFG.</figcaption>
+      </figure>
+    </div>
+
+    <section id="perfil" class="perfil">
+      <h2>Perfil</h2>
+      <p>De pequeña me fascinaban los planetas y las estrellas, y me pasaba el tiempo desmontando aparatos para volver a montarlos hasta entender cómo funcionaban. Estudié Física para seguir haciendo eso a lo grande.</p>
+      <p>Soy de O Barco y busco aportar mi capacidad analítica, técnica y de resolución de problemas en la industria de la comarca, en áreas de laboratorio, control de calidad, procesos o análisis de datos.</p>
+      <p>Incorporación inmediata. Inscrita en Garantía Juvenil, Emprego Galicia y FEUGA para becas de prácticas o contratación.</p>
+    </section>
+
+    <section aria-label="Cifras">
+      <div class="stats">
+        <div><b>5</b><span>técnicas instrumentales en mi TFG</span></div>
+        <div><b>10 a 16 nm</b><span>tamaño de micela, confirmado con dos técnicas</span></div>
+        <div><b>5 días</b><span>de seguimiento de estabilidad</span></div>
+        <div><b>987/1000</b><span>IT Specialist, Python</span></div>
+        <div><b>880/1000</b><span>MOS Excel Associate</span></div>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+
+      <article class="job">
+        <time>2025 a 2026</time>
+        <div>
+          <h3>Caracterización de materiales y análisis de datos</h3>
+          <p class="where">Trabajo de Fin de Grado, Universidad de Santiago de Compostela</p>
+          <ul>
+            <li>Caractericé copolímeros tribloque y su interacción con proteínas con 5 técnicas instrumentales: TEM, DLS, potencial ζ, fluorescencia e ITC. Manejé yo misma los equipos de medida.</li>
+            <li>Trabajé con condiciones controladas (25 y 37 ºC; pH 7,4 y 4,5): preparé las muestras a esas temperaturas y calibré el pH-metro antes de medir. Seguí la estabilidad de tamaño y potencial durante 5 días.</li>
+            <li>Contrasté los resultados con dos técnicas independientes, microscopía electrónica y dispersión de luz, que dieron tamaños de micela muy similares, entre 10 y 16 nm.</li>
+            <li>Procesé y analicé los datos con Python y las imágenes de microscopía con ImageJ.</li>
+            <li>Documenté el procedimiento y los resultados en la memoria final con LaTeX, de forma clara y trazable.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>Durante el grado</time>
+        <div>
+          <h3>Instrumentación y ensayos de laboratorio</h3>
+          <p class="where">Prácticas de laboratorio, USC y Universidad de Zaragoza</p>
+          <ul>
+            <li>Medí con osciloscopio y multímetro, analicé señales y caractericé detectores y celdas solares en el laboratorio de Instrumentación.</li>
+            <li>Monté y ajusté interferómetros en los laboratorios de Óptica, siguiendo siempre las normas de seguridad.</li>
+            <li>Calculé la incertidumbre de cada medida (propagación de errores y mínimos cuadrados) para saber hasta qué punto podía fiarme de un resultado, y lo recogí en memorias de laboratorio detalladas.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <time>2021 y 2025</time>
+        <div>
+          <h3>Trato con personas</h3>
+          <p class="where">Profesora particular y camarera</p>
+          <ul>
+            <li>Profesora particular de matemáticas (2021, Santiago de Compostela): explicación de conceptos complejos de forma clara y adaptada a cada alumno.</li>
+            <li>Camarera (julio de 2025, O Barco de Valdeorras): trabajo en equipo en horas punta, trato directo con clientes y cuidado de la limpieza y la higiene.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="tfg">
+      <h2>Mi TFG: cómo se recubren de proteínas unas nanopartículas</h2>
+      <p class="tfg-lead">Cuando una nanopartícula diseñada para llevar un fármaco entra en la sangre, se recubre sola de proteínas. Ese recubrimiento, la corona proteica, es lo que ven de verdad las células. Yo estudié cómo se forma sobre micelas de dos copolímeros, E<span class="sub">33</span>S<span class="sub">14</span>E<span class="sub">33</span> y E<span class="sub">38</span>S<span class="sub">10</span>E<span class="sub">38</span>, con las dos proteínas del plasma que elegí: seroalbúmina (BSA) y fibrinógeno.</p>
+      <p class="tfg-meta">Procesos de formación de la corona proteica sobre copolímeros de bloque: una perspectiva desde la ciencia de materiales y la biointerfaz. Grado en Física, USC, julio de 2026. Tutora: Silvia Barbosa Fernández. Cotutor: Alejandro Ogando Cortés.</p>
+
+      <figure class="chartbox">
+        <svg viewBox="0 0 470 262" role="img" aria-label="Diámetro de micela medido por TEM y por DLS para los cuatro sistemas: todos entre 10 y 17 nanómetros, con las medias de DLS dentro del rango de las distribuciones de TEM">
+          <g stroke="currentColor" stroke-opacity=".25"><line x1="150" y1="20" x2="150" y2="222"/><line x1="250" y1="20" x2="250" y2="222"/><line x1="350" y1="20" x2="350" y2="222"/><line x1="450" y1="20" x2="450" y2="222"/></g>
+          <line x1="150" y1="222" x2="450" y2="222" stroke="currentColor" stroke-opacity=".6"/>
+          <text x="150" y="240" text-anchor="middle">0</text><text x="250" y="240" text-anchor="middle">10</text><text x="350" y="240" text-anchor="middle">20</text><text x="450" y="240" text-anchor="middle">30</text>
+          <text x="450" y="256" text-anchor="end">diámetro de micela (nm)</text>
+          <text class="lab" x="140" y="52" text-anchor="end">E<tspan baseline-shift="sub" font-size="9">33</tspan>S<tspan baseline-shift="sub" font-size="9">14</tspan>E<tspan baseline-shift="sub" font-size="9">33</tspan>, pH 7,4</text>
+          <text class="lab" x="140" y="102" text-anchor="end">E<tspan baseline-shift="sub" font-size="9">38</tspan>S<tspan baseline-shift="sub" font-size="9">10</tspan>E<tspan baseline-shift="sub" font-size="9">38</tspan>, pH 7,4</text>
+          <text class="lab" x="140" y="152" text-anchor="end">E<tspan baseline-shift="sub" font-size="9">33</tspan>S<tspan baseline-shift="sub" font-size="9">14</tspan>E<tspan baseline-shift="sub" font-size="9">33</tspan>, pH 4,5</text>
+          <text class="lab" x="140" y="202" text-anchor="end">E<tspan baseline-shift="sub" font-size="9">38</tspan>S<tspan baseline-shift="sub" font-size="9">10</tspan>E<tspan baseline-shift="sub" font-size="9">38</tspan>, pH 4,5</text>
+          <g stroke="var(--accent)" stroke-width="2.5" fill="var(--accent)">
+            <line x1="205.6" y1="42" x2="383.2" y2="42"/><circle cx="294.4" cy="42" r="5" stroke="none"/>
+            <line x1="206.2" y1="92" x2="342.4" y2="92"/><circle cx="274.3" cy="92" r="5" stroke="none"/>
+            <line x1="227.3" y1="142" x2="346.9" y2="142"/><circle cx="287.1" cy="142" r="5" stroke="none"/>
+            <line x1="215.9" y1="192" x2="408.9" y2="192"/><circle cx="312.4" cy="192" r="5" stroke="none"/>
+          </g>
+          <g stroke="var(--signal)" stroke-width="2.5" fill="var(--signal)">
+            <line x1="279.8" y1="58" x2="285" y2="58"/><circle cx="282.4" cy="58" r="5" stroke="none"/>
+            <line x1="289" y1="108" x2="295.6" y2="108"/><circle cx="292.3" cy="108" r="5" stroke="none"/>
+            <line x1="263.1" y1="158" x2="278.9" y2="158"/><circle cx="271" cy="158" r="5" stroke="none"/>
+            <line x1="251.6" y1="208" x2="266.6" y2="208"/><circle cx="259.1" cy="208" r="5" stroke="none"/>
+          </g>
+        </svg>
+        <figcaption><span class="k1">TEM</span>: media ± desviación de la distribución de tamaños, medida con ImageJ. <span class="k2">DLS</span>: diámetro hidrodinámico de la micela sola a 25 ºC, media ± desviación entre medidas. Las dos técnicas coinciden: micelas de 11 a 16 nm.</figcaption>
+      </figure>
+
+      <div class="cols">
+        <div>
+          <h3>Tamaño y forma</h3>
+          <p>Micelas esféricas de 11 a 16 nm. El E<span class="sub">33</span>S<span class="sub">14</span>E<span class="sub">33</span> mantiene su diámetro al cambiar el pH. El E<span class="sub">38</span>S<span class="sub">10</span>E<span class="sub">38</span> pasa de 12,43 a 16,24 nm y a pH 7,4 forma agregados en TEM.</p>
+        </div>
+        <div>
+          <h3>Con BSA</h3>
+          <p>El DLS no detecta cambios de tamaño (10 a 15 nm), algo que atribuyo a su límite de resolución con capas finas. Los sistemas siguen estables durante 5 días a 37 ºC y el potencial ζ casi no varía.</p>
+        </div>
+        <div>
+          <h3>Con fibrinógeno</h3>
+          <p>Aparecen diámetros de 51 a 74 nm a 25 ºC y de 30 a 35 nm a 37 ºC. Bajan hasta unos 10 nm al cuarto día, así que lo interpreto como autoagregación transitoria de la proteína y no como una corona estable. En ITC la interacción es muy débil y no se puede ajustar.</p>
+        </div>
+        <div>
+          <h3>Fluorescencia</h3>
+          <p>La emisión del triptófano sube hasta un máximo y luego baja, y el pico se desplaza. Es la evidencia más directa de interacción: la proteína cambia y parte de sus triptófanos pasan a un entorno más hidrófobo, compatible con entrar en el núcleo de la micela.</p>
+        </div>
+      </div>
+
+      <h3 style="font-family:var(--serif);margin:2.5rem 0 .75rem">Termodinámica de la unión BSA y micela (ITC)</h3>
+      <div class="tscroll">
+        <table>
+          <thead><tr><th>Sistema</th><th>K<span class="sub">a</span> (10<sup>5</sup> M<sup>-1</sup>), 25 ºC</th><th>K<span class="sub">a</span> (10<sup>5</sup> M<sup>-1</sup>), 37 ºC</th><th>ΔH (kJ/mol), 25 ºC</th><th>ΔH (kJ/mol), 37 ºC</th></tr></thead>
+          <tbody>
+            <tr><td>E<span class="sub">38</span>S<span class="sub">10</span>E<span class="sub">38</span>, pH 7,4</td><td>10,10 ± 3,03</td><td>14,40 ± 2,29</td><td>59,18 ± 4,62</td><td>66,10 ± 2,50</td></tr>
+            <tr><td>E<span class="sub">33</span>S<span class="sub">14</span>E<span class="sub">33</span>, pH 7,4</td><td>5,15 ± 1,30</td><td>3,26 ± 5,96</td><td>23,30 ± 1,39</td><td>35,90 ± 1,00</td></tr>
+            <tr><td>E<span class="sub">38</span>S<span class="sub">10</span>E<span class="sub">38</span>, pH 4,5</td><td>1,10 ± 0,51</td><td>7,88 ± 2,39</td><td>19,65 ± 10,22</td><td>42,60 ± 24,00</td></tr>
+            <tr><td>E<span class="sub">33</span>S<span class="sub">14</span>E<span class="sub">33</span>, pH 4,5</td><td>3,78 ± 1,59</td><td>3,99 ± 1,26</td><td>14,86 ± 6,88</td><td>36,99 ± 11,25</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="max-width:44rem;margin:0">Todas las interacciones con BSA son endotérmicas (ΔH positivo) y con entropía favorable, típico de interacciones hidrófobas con pérdida de agua en la superficie. La afinidad es moderada.</p>
+
+      <h3 style="font-family:var(--serif);margin:2.5rem 0 .75rem">Cómo medí</h3>
+      <div class="cols">
+        <div><h3>TEM</h3><p>JEOL JEM-1011 a 100 kV, rejillas de cobre con tinción negativa de ácido fosfotúngstico al 2 %.</p></div>
+        <div><h3>DLS y potencial ζ</h3><p>Malvern Zetasizer 5000. Cuatro medidas independientes por muestra, de 10 runs de 15 s cada una en DLS y de 5 runs en ζ.</p></div>
+        <div><h3>Fluorescencia</h3><p>Jasco FP-8350, excitación a 275 nm y 30 adiciones de proteína de 10 µl, con 3 acumulaciones por espectro.</p></div>
+        <div><h3>ITC</h3><p>MicroCal VP-ITC, 27 inyecciones de 10 µl espaciadas 1200 s, a 25 y 37 ºC.</p></div>
+      </div>
+
+      <div class="tfg-note">
+        <h3>Conclusión</h3>
+        <p>Ambos copolímeros forman micelas estables que interactúan de forma moderada con la BSA, una disopsonina, y de forma muy limitada con el fibrinógeno, una opsonina. Es un perfil favorable para evitar el reconocimiento inmunitario y prolongar el tiempo de circulación como nanotransportadores.</p>
+      </div>
+      <div class="tfg-note">
+        <h3>Límites del trabajo</h3>
+        <p>El DLS no es sensible a capas proteicas finas en partículas tan pequeñas, por eso apoyé la interpretación en fluorescencia e ITC. A pH 4,5 haría falta más inyecciones para saturar la superficie micelar. Combinar técnicas fue necesario para no quedarme con una sola lectura.</p>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <div class="cols">
+        <div>
+          <h3>Análisis de datos</h3>
+          <ul><li>Python</li><li>Excel avanzado</li><li>Fundamentos de Power BI</li><li>ImageJ</li><li>LaTeX y paquete Office</li></ul>
+        </div>
+        <div>
+          <h3>Control de calidad y procesos</h3>
+          <ul><li>Calibración</li><li>Cálculo de incertidumbres</li><li>Registro y trazabilidad de resultados</li><li>Cumplimiento de protocolos de seguridad</li></ul>
+        </div>
+        <div>
+          <h3>Instrumentación</h3>
+          <ul><li>Osciloscopio y multímetro</li><li>Interferometría</li><li>Microscopía electrónica (TEM)</li><li>Dispersión de luz (DLS) y potencial ζ</li><li>Fluorescencia y calorimetría (ITC)</li></ul>
+        </div>
+        <div>
+          <h3>Idiomas</h3>
+          <ul><li>Español: nativo</li><li>Gallego: nativo</li><li>Inglés: B2 (Trinity College London ISE II)</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="formacion">
+      <h2>Formación y certificaciones</h2>
+      <ul class="certs">
+        <li><span><strong>Grado en Física</strong>, Universidad de Santiago de Compostela</span><em>2020 a 2026</em></li>
+        <li><span><strong>Programa SICUE</strong>, Universidad de Zaragoza</span><em>2024 a 2025</em></li>
+        <li><span><strong>IT Specialist, Python</strong> (Certiport), 987/1000</span><em>octubre de 2026</em></li>
+        <li><span><strong>Microsoft Office Specialist: Excel Associate</strong>, 880/1000</span><em>diciembre de 2026</em></li>
+        <li><span><strong>Atención al cliente digital</strong> (Konecta)</span><em>noviembre de 2026</em></li>
+        <li><span><strong>Fundamentos de sostenibilidad y tecnología</strong> (IBM)</span><em>diciembre de 2026</em></li>
+      </ul>
+      <p style="color:var(--muted);margin-top:1.25rem">Asignaturas afines: Electrónica Física, Instrumentación Electrónica, Óptica, Termodinámica, Electromagnetismo, Interferometría y Difracción.</p>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Hablemos</h2>
+      <p>Si buscas a alguien que mida con rigor, documente con claridad y se adapte a lo que necesite tu laboratorio, tu planta o tu equipo de datos, escríbeme.</p>
+      <ul>
+        <li>Correo: <a href="mailto:noblaro24@gmail.com">noblaro24@gmail.com</a></li>
+        <li>Teléfono: <a href="tel:+34658472526">+34 658 472 526</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/noeliablancorodriguez">linkedin.com/in/noeliablancorodriguez</a></li>
+        <li>GitHub: <a href="https://github.com/noeliablanco">github.com/noeliablanco</a></li>
+        <li>Ubicación: O Barco de Valdeorras, Ourense. Permiso de conducir B.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Noelia Blanco Rodríguez, 2026</footer>
+</div>
+</body>
+</html>
